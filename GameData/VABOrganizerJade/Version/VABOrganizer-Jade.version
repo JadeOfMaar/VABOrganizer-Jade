@@ -3,7 +3,7 @@
 	"DOWNLOAD":
 	"https://github.com/JadeOfMaar/VABOrganizer-Jade/releases",
 	"URL":
-	"https://raw.githubusercontent.com/JadeOfMaar/VABOrganizer-Jade/main/GameData/VABOrganizer-Jade/Version/VABOrganizer-Jade.version",
+	"https://raw.githubusercontent.com/JadeOfMaar/VABOrganizer-Jade/main/GameData/VABOrganizerJade/Version/VABOrganizer-Jade.version",
 	
 	"GITHUB":
 	{
@@ -15,7 +15,7 @@
 	{
 		"MAJOR":1,
 		"MINOR":7,
-		"PATCH":1,
+		"PATCH":2,
 		"BUILD":0
 	},
 	"KSP_VERSION":
